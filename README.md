@@ -20,7 +20,7 @@ Lo oficial (Guía Docente, Cronograma, entregas y notas) está en el aula virtua
 | 5 | Lun 30/11 | Tu agente programado que avisa por Telegram | [sesion-05](sesion-05/) |
 | 6 | Mar 01/12 | Tu agente usa tu MCP como herramienta; cambiar su modelo | [sesion-06](sesion-06/) |
 | 7 | Mié 02/12 | Claves fuera del código, permisos y pruebas mínimas; revisión en parejas | [sesion-07](sesion-07/) |
-| 8 | Jue 03/12 | Revisión de 3 minutos con el docente; el documento de autoevaluación se entrega el viernes 04/12, antes de las 23:59 | |
+| 8 | Jue 03/12 | Cierre del proyecto; el documento de autoevaluación se entrega el viernes 04/12, antes de las 23:59 | |
 | 9 | Mié 09/12 | Presentaciones: 8 minutos por alumno, obligatorias y presenciales | |
 
 Cada tarde, de 16:30 a 21:30, con descanso de 18:30 a 19:00. La apertura de las 16:30 (el "truco del día") no se repite.

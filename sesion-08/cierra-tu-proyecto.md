@@ -2,7 +2,7 @@
 
 Módulo 10 · Sesión 8 · jueves 03/12/2026
 
-**Hecho** = has tenido tu revisión de 3 minutos con el docente y tu autoevaluación, firmada y en PDF, está entregada en la Actividad del aula virtual **antes del viernes 04/12 a las 23:59**.
+**Hecho** = tu autoevaluación, firmada y en PDF, está entregada en la Actividad del aula virtual **antes del viernes 04/12 a las 23:59**.
 
 Hoy no hay pieza nueva: es el último día de trabajo del proyecto en clase. Puedes seguir mejorándolo hasta el 9/12; ese día presentas lo que diga tu documento.
 
@@ -10,17 +10,15 @@ Hoy no hay pieza nueva: es el último día de trabajo del proyecto en clase. Pue
 |---|---|---|---|
 | 1 | El mínimo para aprobar, comprobado | Tu navegador y tu terminal | 16:45 |
 | 2 | El check de ayer, si no lo hiciste | [`revision-en-parejas.md`](../sesion-07/revision-en-parejas.md) (sesión 7) | Antes del descanso |
-| 3 | Tu revisión de 3 minutos | Tu mesa | De 16:45 a 20:25 |
-| 4 | RAG, con un select (solo para entender) | Las diapositivas y [`rag-en-supabase.md`](rag-en-supabase.md), desde las 19:30 | 19:05 a 19:30 |
-| 5 | El 9 de diciembre | Aquí | 20:30 |
-| 6 | Cierra el día y tu autoevaluación | Tu agente, la plantilla y el aula | 20:40, y antes del viernes 04/12 a las 23:59 |
-| 7 | Antes de irte | [`revisa-mi-proyecto.md`](revisa-mi-proyecto.md) | 21:20 |
+| 3 | RAG, con un select (solo para entender) | Las diapositivas y [`rag-en-supabase.md`](rag-en-supabase.md), desde las 19:30 | 19:05 a 19:30 |
+| 4 | El 9 de diciembre | Aquí | 20:30 |
+| 5 | Cierra el día y tu autoevaluación | Tu agente, la plantilla y el aula | 20:40, y antes del viernes 04/12 a las 23:59 |
+| 6 | Antes de irte | [`revisa-mi-proyecto.md`](revisa-mi-proyecto.md) | 21:20 |
 
 > **Si llegas a las 19:00**
 >
 > 1. `git pull` en tus repos y tu agente abierto ("Lo que necesitas").
-> 2. Pide tu revisión de 3 minutos: levanta la mano cuando acabe la RAG, a las 19:35.
-> 3. La parte 1 y, si no hiciste ayer la revisión en parejas, la parte 2 con otro que tampoco la hizo.
+> 2. La parte 1 y, si no hiciste ayer la revisión en parejas, la parte 2 con otro que tampoco la hizo.
 >
 > Lo mínimo de lo que te has perdido: **en tu system prompt, nada que no puedas enseñar**; se puede sacar, y lo que protege tus datos va en el código y en la base de datos. **La autoevaluación se entrega el viernes 04/12 antes de las 23:59, en PDF, en el aula. Es obligatoria.** La RAG empieza a las 19:05: llegas a tiempo.
 
@@ -68,21 +66,11 @@ Si ayer no hiciste la revisión en parejas, hoy la haces con otro que tampoco la
 
 **Si no tienes pareja,** hazte la hoja tú: las cinco comprobaciones desde fuera en tu propio proyecto y las demás con tu código. Cuenta igual. Y si ya la hiciste ayer, que la hoja esté en tu bitácora o en `revision/`, y tus seis pruebas en `pruebas.md`.
 
-## Parte 3: tu revisión de 3 minutos
-
-El docente pasa por tu mesa. No es una nota: te dice si con lo que tienes llegas al mínimo para aprobar y, si no, qué te falta (guía docente, 5.3). En esos 3 minutos:
-
-- abre tu web, tu `/health` y tu `/mcp` (la parte 1);
-- mira la hoja de la revisión en parejas o tu `pruebas.md`;
-- si traes el borrador de tu autoevaluación, míralo con él.
-
-Tenlo todo abierto en pestañas antes de que llegue. Si entrenaste tu modelo con datos que generó tu agente, dilo: tu error sale de esos datos, y tiene que estar en tu autoevaluación.
-
-## Parte 4: RAG, con un select
+## Parte 3: RAG, con un select
 
 A las 19:05, 25 minutos para entender cómo busca RAG por dentro: qué es un embedding, dónde se guarda (tu Supabase, con pgvector) y que buscar es un select. **No es para montarlo hoy.** Si quieres, el fin de semana: [`rag-en-supabase.md`](rag-en-supabase.md), en `curso` desde las 19:30, con el select de clase y el camino entero del extra de la sesión 4.
 
-## Parte 5: el 9 de diciembre
+## Parte 4: el 9 de diciembre
 
 - **8 minutos: 5 de demo y 3 de preguntas.** Obligatoria y presencial, con turno fijo, desde las 16:30 en el Aula 106. Los turnos te llegan antes.
 - **Presentas lo que dice tu documento:** es tu guion. Una demo rápida de tu app y de tu Telegram.
@@ -104,7 +92,7 @@ A las 19:05, 25 minutos para entender cómo busca RAG por dentro: qué es un emb
 
 **La nota** (guía docente, 5.3 y 5.4): 100 % tu proyecto. Complejidad técnica, 50 % (piezas funcionando e integradas, datos y arquitectura); técnicas del módulo, 30 %; presentación y resolución de problemas, 20 %. Para aprobar, la parte 1. La autoevaluación es obligatoria. La puntualidad suma hasta +0,5.
 
-## Parte 6: cierra el día y tu autoevaluación
+## Parte 5: cierra el día y tu autoevaluación
 
 **1. Cierra el día (5 minutos).** En tu agente, abierto en tu cuaderno:
 
@@ -118,9 +106,8 @@ Cierra el día en mi cuaderno:
    cortos: qué quería conseguir, qué te pedí (los dos o tres prompts que
    funcionaron, tal cual), qué falló y cómo lo arreglamos, y qué he
    aprendido. Que suene a mí, sin adornos.
-3. Añade un quinto apartado, "Cómo llego al 9/12": lo que me dijo el
-   docente en la revisión de 3 minutos (te lo cuento yo), qué funciona
-   hoy y qué me falta.
+3. Añade un quinto apartado, "Cómo llego al 9/12": qué funciona hoy
+   y qué me falta.
 4. Actualiza estado.yaml (sesion: 8; el estado de cada pieza, sin cambiar
    las claves) y todo.md con lo que haré antes del 9/12.
 5. Commit y push en el cuaderno. Ninguna clave, token ni contraseña en
@@ -139,7 +126,7 @@ Cierra el día en mi cuaderno:
 
 Tu documento lo lee un agente que ayuda al docente a preparar tus preguntas. Lo que firmas dice que no tiene nada oculto: ni texto invisible ni instrucciones para una IA.
 
-## Parte 7: antes de irte
+## Parte 6: antes de irte
 
 - El prompt de [`revisa-mi-proyecto.md`](revisa-mi-proyecto.md) de hoy, con tu agente: comprueba que tus URLs responden, que tu documento no lleva claves y que tu demo cabe en 5 minutos.
 - **El miércoles 9/12, trae:** tu portátil y su cargador, con tu demo abierta en pestañas; Render despierto en los 15 minutos de antes (se duerme a los 15 minutos sin uso); un plan B con capturas o un vídeo corto de cada pieza; tu clave de AI Studio (la de pago dura hasta ese día); y tus enlaces en "Ideas y URLs".
@@ -150,7 +137,7 @@ Tu documento lo lee un agente que ayuda al docente a preparar tus preguntas. Lo 
 
 Siete escalones, de fácil a difícil. Todos mejoran tu presentación del 9/12; ninguno es una pieza nueva. El 2, el 5 y el 6 tienen diapositiva de reserva: llama al docente y te la enseña en dos minutos.
 
-1. **Tu demo, cronometrada.** Hazla entera dos veces, en voz alta, con un cronómetro: los 5 minutos de la parte 5. **Hecho cuando** las dos veces cabe en 5 minutos y has apuntado en `todo.md` qué recortas si un día va lenta.
+1. **Tu demo, cronometrada.** Hazla entera dos veces, en voz alta, con un cronómetro: los 5 minutos de la parte 4. **Hecho cuando** las dos veces cabe en 5 minutos y has apuntado en `todo.md` qué recortas si un día va lenta.
 2. **Tu plan B, grabado.** Una captura o un vídeo corto de cada pieza funcionando, en una carpeta que abres sin internet. En Mac, **Cmd+Shift+5** y el botón de grabar; para parar, el botón de la barra de menús. En Windows 11, la herramienta **Recortes** en modo vídeo, o **Windows+Alt+R** (graba la ventana activa); si no te sale, capturas con **Windows+Shift+S**. **Hecho cuando** con la wifi apagada enseñas cada pieza desde esa carpeta.
 3. **Las tres preguntas más difíciles.** Pídele a tu agente las tres preguntas más difíciles que te pueden hacer sobre tu arquitectura, tus errores y tus decisiones (con `revisa-mi-proyecto.md`, punto 6), y contéstalas tú, en voz alta y sin él. **Hecho cuando** las tres tienen tu respuesta, escrita por ti, en tu cuaderno.
 4. **Tu README como portafolio.** En el repo de tu app: qué hace en dos frases, sus URLs, una captura y cómo se arranca en local. Sin claves: las variables, con su nombre y un marcador. **Hecho cuando** alguien que no te conoce entiende tu proyecto leyendo solo el README.
