@@ -22,7 +22,7 @@ Hoy no hay pieza nueva: es el último día de trabajo del proyecto en clase. Pue
 > 2. Pide tu revisión de 3 minutos: levanta la mano cuando acabe la RAG, a las 19:35.
 > 3. La parte 1 y, si no hiciste ayer la revisión en parejas, la parte 2 con otro que tampoco la hizo.
 >
-> Lo mínimo de lo que te has perdido: **en tu system prompt, nada que no puedas enseñar**; se puede sacar, y lo que protege tus datos va en el código y en la base de datos. **La autoevaluación se entrega hoy antes de las 23:59, en PDF, en el aula; sin ella, la nota máxima es 7,0.** La RAG empieza a las 19:05: llegas a tiempo.
+> Lo mínimo de lo que te has perdido: **en tu system prompt, nada que no puedas enseñar**; se puede sacar, y lo que protege tus datos va en el código y en la base de datos. **La autoevaluación se entrega hoy antes de las 23:59, en PDF, en el aula. Es obligatoria.** La RAG empieza a las 19:05: llegas a tiempo.
 
 ## Lo que necesitas
 
@@ -31,7 +31,7 @@ Hoy no hay pieza nueva: es el último día de trabajo del proyecto en clase. Pue
 - **Tu agente de código** abierto en la carpeta de tu cuaderno.
 - **Para la autoevaluación:** Word o Google Docs, y el aula virtual (Actividades: la plantilla, el prompt "Tu autoevaluación, con tu agente" y la Actividad de entrega).
 
-**La regla de siempre:** una clave o un token nunca va a un chat, al foro, a un compañero ni a un archivo de tus repos. Tampoco a tu autoevaluación ni a sus capturas.
+**La regla de siempre:** una clave o un token nunca va a un chat, al foro, a un compañero ni a un archivo de tus repos. La única excepción es la tabla 1.5 de tu autoevaluación: las claves para que el docente arranque tu proyecto en local (sin las de IA), que pegas tú a mano y que en enero cambias todas. Nunca en las capturas.
 
 ---
 
@@ -102,7 +102,7 @@ A las 19:05, 25 minutos para entender cómo busca RAG por dentro: qué es un emb
 | 0:30 | El aviso de tu agente en el móvil |
 | 0:30 | Qué falló y cómo lo arreglaste |
 
-**La nota** (guía docente, 5.3 y 5.4): 100 % tu proyecto. Complejidad técnica, 50 % (piezas funcionando e integradas, datos y arquitectura); técnicas del módulo, 30 %; presentación y resolución de problemas, 20 %. Para aprobar, la parte 1. Sin autoevaluación, la nota máxima es 7,0. La puntualidad suma hasta +0,5.
+**La nota** (guía docente, 5.3 y 5.4): 100 % tu proyecto. Complejidad técnica, 50 % (piezas funcionando e integradas, datos y arquitectura); técnicas del módulo, 30 %; presentación y resolución de problemas, 20 %. Para aprobar, la parte 1. La autoevaluación es obligatoria. La puntualidad suma hasta +0,5.
 
 ## Parte 6: cierra el día y tu autoevaluación
 

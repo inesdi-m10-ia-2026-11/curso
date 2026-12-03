@@ -1,6 +1,6 @@
 # Revisa mi proyecto (sesión 8)
 
-Diez minutos para saber si llegas al 9 de diciembre con lo que dice tu documento: que tus URLs responden hoy, que tu autoevaluación dice lo que hay de verdad y no lleva ninguna clave, y que tu demo cabe en 5 minutos. Tres partes: un prompt para tu agente, lo que miras **tú** y lo que haces con el resultado.
+Diez minutos para saber si llegas al 9 de diciembre con lo que dice tu documento: que tus URLs responden hoy, que tu autoevaluación dice lo que hay de verdad y tu borrador no lleva ninguna clave (las de la tabla 1.5 van solo en la plantilla), y que tu demo cabe en 5 minutos. Tres partes: un prompt para tu agente, lo que miras **tú** y lo que haces con el resultado.
 
 Va después del prompt de la autoevaluación ("Tu autoevaluación, con tu agente", en el aula), no en su lugar. Aquel escribe tu documento sin llamar a tus URLs; este las comprueba desde fuera, sin ningún token.
 
