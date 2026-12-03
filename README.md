@@ -19,7 +19,7 @@ Lo oficial (Guía Docente, Cronograma, entregas y notas) está en el aula virtua
 | 4 | Jue 26/11 | Tu servidor MCP conectado a un asistente de IA. Comprobación: tus tres URLs | [sesion-04](sesion-04/) |
 | 5 | Lun 30/11 | Tu agente programado que avisa por Telegram | |
 | 6 | Mar 01/12 | Tu agente usa tu MCP como herramienta; cambiar su modelo | |
-| 7 | Mié 02/12 | Claves fuera del código, permisos y pruebas mínimas; revisión en parejas | |
+| 7 | Mié 02/12 | Claves fuera del código, permisos y pruebas mínimas; revisión en parejas | [sesion-07](sesion-07/) |
 | 8 | Jue 03/12 | Entrega del documento de autoevaluación y revisión de 3 minutos con el docente | |
 | 9 | Mié 09/12 | Presentaciones: 8 minutos por alumno, obligatorias y presenciales | |
 
@@ -66,6 +66,16 @@ Cada tarde, de 16:30 a 21:30, con descanso de 18:30 a 19:00. La apertura de las 
 | [revisa-mi-proyecto.md](sesion-04/revisa-mi-proyecto.md) | El prompt para saber por dónde vas, con las piezas de la sesión 4 |
 | [extra-rag.md](sesion-04/extra-rag.md) | Extra para quien ya tiene su MCP: RAG servido por tu MCP, con los archivos de apoyo en [extra-rag/](sesion-04/extra-rag/) |
 | [diapositivas-sesion-04.pdf](sesion-04/diapositivas-sesion-04.pdf) | Las diapositivas de la sesión, en PDF, con las de reserva al final |
+
+## Sesión 7
+
+| Archivo | Para qué |
+|---|---|
+| [rompe-pisos-madrid.ipynb](sesion-07/rompe-pisos-madrid.ipynb) | Práctica guiada en Colab: con la llave pública de una web lees pisos que aún no se han publicado y engañas a un agente; después, las defensas. Sin instalar nada |
+| [seguridad-y-pruebas.md](sesion-07/seguridad-y-pruebas.md) | La guía de la sesión: tus claves fuera del código y del historial, tus tokens en su sitio, lo que encontró tu pareja arreglado y tus seis pruebas en `pruebas.md` |
+| [revision-en-parejas.md](sesion-07/revision-en-parejas.md) | La hoja de la revisión en parejas: lo que miras en el proyecto de tu pareja, empezando por sus claves |
+| [revisa-mi-proyecto.md](sesion-07/revisa-mi-proyecto.md) | El prompt para saber por dónde vas, con las piezas de la sesión 7 |
+| [diapositivas-sesion-07.pdf](sesion-07/diapositivas-sesion-07.pdf) | Las diapositivas de la sesión, en PDF, con las de reserva al final |
 
 ## Otros repositorios
 
