@@ -65,7 +65,7 @@ Ninguna clave, token ni contraseña en lo que escribas.
 
 - **Tu `/mcp` da 200 sin token:** lo primero. Tu MCP está abierto: vuelve a poner el token (sesión 4) y comprueba que da 401.
 - **Falta una pieza del mínimo:** es tu tarea hasta el 9/12, antes que cualquier otra. Si no llegas, dilo en tu documento y en tu presentación: qué falta y qué has intentado.
-- **Tu documento dice "Funciona" y no responde:** o lo arreglas, o cambias el documento a "A medias" y lo vuelves a subir antes de las 23:59. El 9/12 se presenta lo que dice el documento.
+- **Tu documento dice "Funciona" y no responde:** o lo arreglas, o cambias el documento a "A medias" y lo vuelves a subir antes del viernes 04/12 a las 23:59. El 9/12 se presenta lo que dice el documento.
 - **Una clave en tu documento o en una captura:** quítala, vuelve a sacar el PDF y súbelo otra vez. Y cambia esa clave (sesión 7, parte 1): ya ha salido de tu portátil.
 - **Tu demo pasa de 5 minutos:** recorta por donde dice tu agente y cronométrala (escalón 1 de `cierra-tu-proyecto.md`).
 - **Las tres preguntas:** contéstalas tú, por escrito y en voz alta, sin tu agente (escalón 3).

@@ -17,10 +17,10 @@ Lo oficial (Guía Docente, Cronograma, entregas y notas) está en el aula virtua
 | 2 | Mar 24/11 | Tus datos en Supabase y una app con login, publicada en Vercel | [sesion-02](sesion-02/) |
 | 3 | Mié 25/11 | Tu modelo servido como API en Render y usado desde tu app | [sesion-03](sesion-03/) |
 | 4 | Jue 26/11 | Tu servidor MCP conectado a un asistente de IA. Comprobación: tus tres URLs | [sesion-04](sesion-04/) |
-| 5 | Lun 30/11 | Tu agente programado que avisa por Telegram | |
-| 6 | Mar 01/12 | Tu agente usa tu MCP como herramienta; cambiar su modelo | |
+| 5 | Lun 30/11 | Tu agente programado que avisa por Telegram | [sesion-05](sesion-05/) |
+| 6 | Mar 01/12 | Tu agente usa tu MCP como herramienta; cambiar su modelo | [sesion-06](sesion-06/) |
 | 7 | Mié 02/12 | Claves fuera del código, permisos y pruebas mínimas; revisión en parejas | [sesion-07](sesion-07/) |
-| 8 | Jue 03/12 | Entrega del documento de autoevaluación y revisión de 3 minutos con el docente | |
+| 8 | Jue 03/12 | Revisión de 3 minutos con el docente; el documento de autoevaluación se entrega el viernes 04/12, antes de las 23:59 | |
 | 9 | Mié 09/12 | Presentaciones: 8 minutos por alumno, obligatorias y presenciales | |
 
 Cada tarde, de 16:30 a 21:30, con descanso de 18:30 a 19:00. La apertura de las 16:30 (el "truco del día") no se repite.
@@ -66,6 +66,26 @@ Cada tarde, de 16:30 a 21:30, con descanso de 18:30 a 19:00. La apertura de las 
 | [revisa-mi-proyecto.md](sesion-04/revisa-mi-proyecto.md) | El prompt para saber por dónde vas, con las piezas de la sesión 4 |
 | [extra-rag.md](sesion-04/extra-rag.md) | Extra para quien ya tiene su MCP: RAG servido por tu MCP, con los archivos de apoyo en [extra-rag/](sesion-04/extra-rag/) |
 | [diapositivas-sesion-04.pdf](sesion-04/diapositivas-sesion-04.pdf) | Las diapositivas de la sesión, en PDF, con las de reserva al final |
+
+## Sesión 5
+
+| Archivo | Para qué |
+|---|---|
+| [un-agente-en-40-lineas.ipynb](sesion-05/un-agente-en-40-lineas.ipynb) | Práctica guiada en Colab: montas un agente pequeño, pieza a pieza, sobre la muestra de Pisos Madrid. Primero un flujo fijo, después un modelo que pide herramientas y el bucle que lo convierte en agente |
+| [tu-agente-programado.md](sesion-05/tu-agente-programado.md) | La guía de la sesión: tu agente en Supabase que te avisa por Telegram a la hora que programas, con su token |
+| [plantilla-agente/](sesion-05/plantilla-agente/) | La plantilla de la función (`index.ts`) y el SQL del reloj con `pg_cron` (`cron.sql`) |
+| [revisa-mi-proyecto.md](sesion-05/revisa-mi-proyecto.md) | El prompt para saber por dónde vas, con las piezas de la sesión 5 |
+| [diapositivas-sesion-05.pdf](sesion-05/diapositivas-sesion-05.pdf) | Las diapositivas de la sesión, en PDF, con las de reserva al final |
+
+## Sesión 6
+
+| Archivo | Para qué |
+|---|---|
+| [es-un-chollo-de-tres-formas.ipynb](sesion-06/es-un-chollo-de-tres-formas.ipynb) | Práctica guiada en Colab: la misma pregunta contestada con una regla, con un LLM de salida cerrada y con un LLM a secas, y una tabla para compararlas |
+| [tu-agente-con-herramientas.md](sesion-06/tu-agente-con-herramientas.md) | La guía de la sesión: tu agente pide los datos a tu MCP, en orden fijo o decidiendo él, y lo pruebas con dos modelos |
+| [plantilla-agente-mcp/](sesion-06/plantilla-agente-mcp/) | La plantilla de la función `agente-mcp`, con los modos `fijo` y `agente` |
+| [revisa-mi-proyecto.md](sesion-06/revisa-mi-proyecto.md) | El prompt para saber por dónde vas, con las piezas de la sesión 6 |
+| [diapositivas-sesion-06.pdf](sesion-06/diapositivas-sesion-06.pdf) | Las diapositivas de la sesión, en PDF, con las de reserva al final |
 
 ## Sesión 7
 

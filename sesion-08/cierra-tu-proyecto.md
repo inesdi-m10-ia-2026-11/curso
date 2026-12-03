@@ -2,7 +2,7 @@
 
 Módulo 10 · Sesión 8 · jueves 03/12/2026
 
-**Hecho** = has tenido tu revisión de 3 minutos con el docente y tu autoevaluación, firmada y en PDF, está entregada en la Actividad del aula virtual **antes de las 23:59 de hoy**.
+**Hecho** = has tenido tu revisión de 3 minutos con el docente y tu autoevaluación, firmada y en PDF, está entregada en la Actividad del aula virtual **antes del viernes 04/12 a las 23:59**.
 
 Hoy no hay pieza nueva: es el último día de trabajo del proyecto en clase. Puedes seguir mejorándolo hasta el 9/12; ese día presentas lo que diga tu documento.
 
@@ -13,7 +13,7 @@ Hoy no hay pieza nueva: es el último día de trabajo del proyecto en clase. Pue
 | 3 | Tu revisión de 3 minutos | Tu mesa | De 16:45 a 20:25 |
 | 4 | RAG, con un select (solo para entender) | Las diapositivas y [`rag-en-supabase.md`](rag-en-supabase.md), desde las 19:30 | 19:05 a 19:30 |
 | 5 | El 9 de diciembre | Aquí | 20:30 |
-| 6 | Cierra el día y tu autoevaluación | Tu agente, la plantilla y el aula | 20:40, y antes de las 23:59 |
+| 6 | Cierra el día y tu autoevaluación | Tu agente, la plantilla y el aula | 20:40, y antes del viernes 04/12 a las 23:59 |
 | 7 | Antes de irte | [`revisa-mi-proyecto.md`](revisa-mi-proyecto.md) | 21:20 |
 
 > **Si llegas a las 19:00**
@@ -22,7 +22,7 @@ Hoy no hay pieza nueva: es el último día de trabajo del proyecto en clase. Pue
 > 2. Pide tu revisión de 3 minutos: levanta la mano cuando acabe la RAG, a las 19:35.
 > 3. La parte 1 y, si no hiciste ayer la revisión en parejas, la parte 2 con otro que tampoco la hizo.
 >
-> Lo mínimo de lo que te has perdido: **en tu system prompt, nada que no puedas enseñar**; se puede sacar, y lo que protege tus datos va en el código y en la base de datos. **La autoevaluación se entrega hoy antes de las 23:59, en PDF, en el aula. Es obligatoria.** La RAG empieza a las 19:05: llegas a tiempo.
+> Lo mínimo de lo que te has perdido: **en tu system prompt, nada que no puedas enseñar**; se puede sacar, y lo que protege tus datos va en el código y en la base de datos. **La autoevaluación se entrega el viernes 04/12 antes de las 23:59, en PDF, en el aula. Es obligatoria.** La RAG empieza a las 19:05: llegas a tiempo.
 
 ## Lo que necesitas
 
@@ -135,7 +135,7 @@ Cierra el día en mi cuaderno:
 4. Lo pasas a la plantilla (Word o Google Docs), con tus capturas.
 5. Firmas, lo pasas a PDF y lo subes a la Actividad.
 
-**Antes de las 23:59 de hoy.** Lo que no acabes en clase, en casa. Si el aula no te deja entregar, escribe al docente por el aula antes de las 23:59 y guarda tu PDF tal como está.
+**Antes del viernes 04/12 a las 23:59.** Lo que no acabes en clase, en casa. Si el aula no te deja entregar, escribe al docente por el aula antes de esa hora y guarda tu PDF tal como está.
 
 Tu documento lo lee un agente que ayuda al docente a preparar tus preguntas. Lo que firmas dice que no tiene nada oculto: ni texto invisible ni instrucciones para una IA.
 
@@ -193,7 +193,7 @@ Para después del 9/12, o para quien va muy por delante. Una línea por idea y s
 | En PowerShell, `curl` pide parámetros o da un error raro | Escribe `curl.exe`, no `curl` |
 | Tu agente te pide una clave "para comprobar" | No se la des. Para comprobar tus URLs desde fuera no hace falta |
 | No tienes Word | Google Docs, gratis con tu cuenta de Google (el prompt del aula, paso 4) |
-| El aula no te deja entregar | Escribe al docente por el aula antes de las 23:59 y guarda tu PDF |
+| El aula no te deja entregar | Escribe al docente por el aula antes del viernes 04/12 a las 23:59 y guarda tu PDF |
 
 ## Qué está probado
 
